@@ -1,0 +1,145 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: var(--font-family, CircularSpTitle, CircularSpTitle-Tall, CircularSp-Arab, CircularSp-Hebr, CircularSp-Cyrl, CircularSp-Grek, CircularSp-Deva, var(--fallback-fonts, sans-serif));
+}
+main{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+header{
+    background-color: #ffffff;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 80px 0px 80px;
+    font-family: var(--font-family, CircularSpTitle, CircularSpTitle-Tall, CircularSp-Arab, CircularSp-Hebr, CircularSp-Cyrl, CircularSp-Grek, CircularSp-Deva, var(--fallback-fonts, sans-serif));
+}
+.rightheader{
+    display: flex;
+    gap: 30px;
+}
+.rightheader a{
+    color: black;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+}
+.rightheader a:hover{
+    color: RGB(26, 186, 83);
+}
+.section1{
+    height: 440px;
+    background-color: #9572d4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    gap: 20px;
+}
+.section1left{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.section1left h2{
+    font-size: 48px;
+    font-weight: 700;
+    margin-top: 150px;
+}
+.section1left p{
+    width: 600px;
+    font-weight: 500;
+    font-size: 16px;
+}
+.section1right img{
+    margin-top: 100px;
+}
+
+.section2{
+    padding: 50px 130px;
+}
+.section2content{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 70px;
+}
+.mini{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 2px;
+    width: 300px;
+}
+.pic{
+     background-color: #b49bc8;
+     border-radius: 9999px;
+     width: 210px;
+     height: 210px;
+     padding: 20px;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+}
+.mini h3{
+    font-size: 20px;
+    font-weight: 600;
+}
+.mini p{
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+}
+.mini i{
+    font-size: 14px;
+    font-weight: 400;
+    text-align: center;
+    color: grey;
+}
+.mini a{
+    color: green;
+    text-decoration: none;
+}
+.section3{
+    background-color: black;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    gap: 900px;
+    padding: 20px 100px;
+    font-family: var(--font-family, CircularSpTitle, CircularSpTitle-Tall, CircularSp-Arab, CircularSp-Hebr, CircularSp-Cyrl, CircularSp-Grek, CircularSp-Deva, var(--fallback-fonts, sans-serif));
+}
+.section3right{
+    display: flex;
+    gap: 20px;
+}
+.section3right a{
+    font-size: 16px;
+    font-weight: 700;
+    color: white;
+    text-decoration: none;
+}
+.section3right a:hover{
+    color: RGB(26, 186, 83);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+RGB(26, 186, 83)

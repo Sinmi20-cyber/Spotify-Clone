@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.flowing{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: end;
+}
+.flow{
+   background-color: #c3f0c8;
+   width: 350px;
+   height: 100px;
+   padding: 20px;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   border-radius: 20px;
+   font-family: Arial, Helvetica, sans-serif;
+   gap: 15px;
+}
+.flow p{
+    font-size: 14px;
+    color: grey;
+}
+.flow h3{
+    color: black;
+    font-size: 20px;
+    font-weight: 400;
+    width: 300px;
+}
+.flop{
+    background-color: #ffcdd2;
+    width: 350px;
+    height: 100px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    gap: 15px;
+ }
+ .flop p{
+     font-size: 14px;
+     color: grey;
+ }
+ .flop h3{
+     color: black;
+     font-size: 20px;
+     font-weight: 400;
+     width: 300px;
+ }
